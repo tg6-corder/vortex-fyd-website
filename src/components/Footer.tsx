@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { SITE_CONTENT } from "@/constants/content";
 import { motion, AnimatePresence } from "framer-motion";
 import { Mail, User, ChevronDown, Video } from "lucide-react";
@@ -126,8 +127,12 @@ export default function Footer() {
         <div className="w-full flex flex-col md:flex-row justify-between items-center py-8 border-t border-white/5 text-[10px] text-foreground/40 uppercase tracking-[0.3em] font-medium">
           <p>{SITE_CONTENT.footer.bottom.copyright}</p>
           <div className="flex gap-8 mt-6 md:mt-0">
-            <span className="hover:text-gold transition-colors cursor-pointer">{SITE_CONTENT.footer.bottom.privacy}</span>
-            <span className="hover:text-gold transition-colors cursor-pointer">{SITE_CONTENT.footer.bottom.terms}</span>
+            <Link href="/privacy" className="hover:text-gold transition-colors">
+              {SITE_CONTENT.footer.bottom.privacy}
+            </Link>
+            <Link href="/terms" className="hover:text-gold transition-colors">
+              {SITE_CONTENT.footer.bottom.terms}
+            </Link>
           </div>
         </div>
       </div>

@@ -17,9 +17,9 @@ export const SITE_CONTENT = {
   navbar: {
     logo: "VORTEX FYD",
     links: [
-      { name: "Digital Lab", href: "#apps" },
-      { name: "Media", href: "#media" },
-      { name: "Company", href: "#company" },
+      { name: "Digital Lab", href: "/#apps" },
+      { name: "Media", href: "/#media" },
+      { name: "Company", href: "/#company" },
     ],
   },
 
