@@ -119,10 +119,10 @@ export default function PrivacyPolicyPage() {
                 </span>
                 当方が保有するデータの開示、訂正、または削除をご希望の場合は、下記お問い合わせ窓口（
                 <a
-                  href="mailto:contact@vortex-fyd.com"
+                  href="mailto:vortex.fyd14@gmail.com"
                   className="text-gold underline decoration-gold/40 hover:text-gold-light"
                 >
-                  contact@vortex-fyd.com
+                  vortex.fyd14@gmail.com
                 </a>
                 ）までご連絡ください。本人確認のうえ、合理的な期間内に対応いたします。
               </li>
@@ -167,10 +167,10 @@ export default function PrivacyPolicyPage() {
               <dt className="text-foreground/50">お問い合わせ</dt>
               <dd>
                 <a
-                  href="mailto:contact@vortex-fyd.com"
+                  href="mailto:vortex.fyd14@gmail.com"
                   className="text-gold underline decoration-gold/40 hover:text-gold-light"
                 >
-                  contact@vortex-fyd.com
+                  vortex.fyd14@gmail.com
                 </a>
               </dd>
             </dl>
@@ -200,10 +200,10 @@ export default function PrivacyPolicyPage() {
                 <strong className="text-foreground">Data Deletion &amp; Contact:</strong>{" "}
                 Local app data can be removed via in-app deletion controls or by uninstalling the app. For deletion requests regarding support correspondence or any server-side data, please contact{" "}
                 <a
-                  href="mailto:contact@vortex-fyd.com"
+                  href="mailto:vortex.fyd14@gmail.com"
                   className="text-gold underline decoration-gold/40 hover:text-gold-light"
                 >
-                  contact@vortex-fyd.com
+                  vortex.fyd14@gmail.com
                 </a>
                 .
               </p>

@@ -87,7 +87,7 @@ export const SITE_CONTENT = {
     contact: {
       label: "お問い合わせ / Contact",
       description: "プロダクトに関するご質問やコラボレーション、メディア掲載のご依頼などはこちら。",
-      email: "contact@vortex-fyd.com",
+      email: "vortex.fyd14@gmail.com",
     },
     bottom: {
       copyright: "© 2026 VORTEX FYD. ALL RIGHTS RESERVED.",

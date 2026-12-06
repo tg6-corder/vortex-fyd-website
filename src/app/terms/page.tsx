@@ -127,10 +127,10 @@ export default function TermsOfServicePage() {
               <dt className="text-foreground/50">お問い合わせ</dt>
               <dd>
                 <a
-                  href="mailto:contact@vortex-fyd.com"
+                  href="mailto:vortex.fyd14@gmail.com"
                   className="text-gold underline decoration-gold/40 hover:text-gold-light"
                 >
-                  contact@vortex-fyd.com
+                  vortex.fyd14@gmail.com
                 </a>
               </dd>
             </dl>
