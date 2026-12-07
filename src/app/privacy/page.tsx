@@ -42,7 +42,7 @@ export default function PrivacyPolicyPage() {
               1. 適用範囲
             </h2>
             <p>
-              本プライバシーポリシー（以下「本ポリシー」）は、VORTEX FYD（代表：田中 嗣朗、以下「当方」）が提供するすべてのモバイルアプリケーション（StockEcho、VortexNote、NForgEt、ARSS その他 VORTEX FYD が提供するすべてのアプリを含みます。以下「本アプリ」）および Web サイト（
+              本プライバシーポリシー（以下「本ポリシー」）は、VORTEX FYD（代表：田中 嗣朗、以下「当方」）が提供するすべてのモバイルアプリケーション（FlyerCal、StockEcho、VortexNote、NForgEt、ARSS その他 VORTEX FYD が提供するすべてのアプリを含みます。以下「本アプリ」）および Web サイト（
               <a
                 href="https://vortex-fyd.com/"
                 className="text-gold underline decoration-gold/40 hover:text-gold-light"
@@ -72,6 +72,12 @@ export default function PrivacyPolicyPage() {
                   AI 機能・外部連携機能の利用に伴う送信データ：
                 </span>
                 文字起こし、要約、翻訳、外部サービス連携等の機能を利用する場合、ユーザー自身の操作に基づき入力テキストや音声データ等を外部 API または連携先サービスへ送信し、応答生成および連携処理のために利用します。
+              </li>
+              <li>
+                <span className="text-foreground font-medium">
+                  FlyerCal におけるカメラ画像および Google Drive API（drive.file）の取り扱い：
+                </span>
+                FlyerCal はチラシ・案内状の文字認識（OCR）をすべて端末内（オンデバイス）で完結させ、開発者サーバーへ画像や認識テキストを送信・保存しません。Google Drive 連携を有効にした場合に限り、ユーザーの明示的な許可のもと非機密スコープ（drive.file）を用いて、ユーザー自身の Google ドライブ（FlyerCal フォルダ）へ該当画像のみを保存し、カレンダー予定から参照できるリンクを取得します。Google API から取得したデータの利用は Google API Services User Data Policy（Limited Use 要件を含む）を遵守します。
               </li>
               <li>
                 <span className="text-foreground font-medium">
@@ -186,11 +192,11 @@ export default function PrivacyPolicyPage() {
                 VORTEX FYD (Representative: Tsuguro Tanaka), 2F-C Shibuya Dogenzaka Tokyu Building, 1-10-8 Dogenzaka, Shibuya-ku, Tokyo 150-0043, Japan.
               </p>
               <p>
-                <strong className="text-foreground">Scope:</strong> This Privacy Policy applies to all mobile applications provided by VORTEX FYD (including StockEcho, VortexNote, NForgEt, ARSS, and other apps published under VORTEX FYD) and https://vortex-fyd.com/.
+                <strong className="text-foreground">Scope:</strong> This Privacy Policy applies to all mobile applications provided by VORTEX FYD (including FlyerCal, StockEcho, VortexNote, NForgEt, ARSS, and other apps published under VORTEX FYD) and https://vortex-fyd.com/.
               </p>
               <p>
                 <strong className="text-foreground">Data Collection &amp; Purpose:</strong>{" "}
-                User-created content (notes, study logs, audio recordings) is primarily stored locally on your device or in your chosen storage to deliver app functionality. When you explicitly trigger AI or external sync features, the relevant input is transmitted to the respective API or integrated service solely to perform the requested action. Crash/diagnostic logs (where applicable) and support inquiry details (email address and message) are used only for app stability and user support.
+                User-created content (notes, study logs, audio recordings) is primarily stored locally on your device or in your chosen storage to deliver app functionality. When you explicitly trigger AI or external sync features, the relevant input is transmitted to the respective API or integrated service solely to perform the requested action. In FlyerCal, optical character recognition (OCR) runs strictly on-device without transmitting images to developer servers; when you opt in to Google Drive sync, only the limited-access drive.file scope is used to upload flyer photos to your own Google Drive, in compliance with Google API Services User Data Policy (including Limited Use requirements). Crash/diagnostic logs (where applicable) and support inquiry details (email address and message) are used only for app stability and user support.
               </p>
               <p>
                 <strong className="text-foreground">No Sale of Personal Data:</strong>{" "}
