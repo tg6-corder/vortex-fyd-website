@@ -6,8 +6,67 @@ import Footer from "@/components/Footer";
 export const metadata: Metadata = {
   title: "Privacy Policy | VORTEX FYD",
   description:
-    "VORTEX FYDが提供するモバイルアプリケーションおよびWebサイトのプライバシーポリシーです。",
+    "VORTEX FYDが提供するモバイルアプリケーションおよびWebサイトのプライバシーポリシーです。アプリ別のデータ取り扱い・権限・医療免責事項も掲載しています。",
 };
+
+const APP_DISCLOSURES = [
+  {
+    id: "obetrack",
+    name: "ObeTrack",
+    category: "医療・ヘルスケア系（開発中）",
+    body: "体重・生活習慣・健康関連の記録データは原則としてユーザーの端末内ローカルに保存され、開発者サーバーへ無断で送信・収集することはありません。本アプリは健康管理・記録の補助を目的としたツールであり、医師による診断・治療・医療行為の代替となるものではありません（Medical Disclaimer）。",
+    permissions: "通知（リマインダー設定時）等",
+  },
+  {
+    id: "tsushinmemo",
+    name: "TsuShinMemo（通診メモ）",
+    category: "医療・ヘルスケア系（開発中）",
+    body: "マイクおよび音声認識機能は、診察時の説明のメモ作成・要約補助のために使用します。音声データは原則として端末内／ブラウザ内で処理され、開発者サーバーへ永続保存することはありません。ユーザーが任意で外部 AI API キーを設定した場合に限り、ユーザー自身の操作に応じて要約対象テキストが外部 API へ送信されます。本アプリは情報整理の補助ツールであり、医療診断・治療の代替ではありません。",
+    permissions: "マイク／音声認識",
+  },
+  {
+    id: "arss",
+    name: "ARSS",
+    category: "医療・ヘルスケア系（開発中）",
+    body: "オーディオ刺激やトレーニングに関する設定・履歴は端末内に保存され、開発者サーバーへ外部送信することはありません。本アプリは医療機器ではなく、疾患の診断・治療・予防を目的とするものではありません。",
+    permissions: "オーディオ出力等",
+  },
+  {
+    id: "flyercal",
+    name: "FlyerCal",
+    category: "ユーティリティ系（開発中）",
+    body: "カメラ権限およびチラシ・案内状の文字認識（OCR）はすべて端末内（オンデバイス）で完結し、開発者サーバーへ画像や認識テキストを送信・保存しません。Google Drive 連携を有効にした場合に限り、ユーザーの明示的な許可のもと非機密スコープ（drive.file）を用いてユーザー自身の Google ドライブ（FlyerCal フォルダ）へ該当画像のみを保存します。Google API から取得したデータの利用は Google API Services User Data Policy（Limited Use 要件を含む）を遵守します。",
+    permissions: "カメラ、カレンダー、Google Drive API（drive.file・任意）",
+  },
+  {
+    id: "vortex-clipper-2",
+    name: "VORTEX_CLIPPER 2",
+    category: "ユーティリティ系（開発中）",
+    body: "Web 記事のクリップおよび Notion 等の外部サービス連携のために OAuth 認証を使用する場合、認証プロキシはアクセストークン交換処理のみに利用します。ユーザーのクリップ内容や認証情報を開発者サーバーに永続保存することはありません。",
+    permissions: "インターネット通信、外部サービス OAuth 連携（任意）",
+  },
+  {
+    id: "quick-voice-memo",
+    name: "quick_voice_memo",
+    category: "ユーティリティ系（開発中）",
+    body: "マイク権限はユーザー操作による録音および音声メモの保存のみに利用します。録音データは原則端末内に保存され、ユーザーが明示的に外部連携・共有を実行しない限り開発者サーバーや第三者へ送信することはありません。",
+    permissions: "マイク",
+  },
+  {
+    id: "platecost",
+    name: "PlateCost",
+    category: "ユーティリティ系（開発中）",
+    body: "食材・料理のコスト計算およびメモ記録は端末内に保存されます。アプリ内の削除操作またはアプリのアンインストールにより、端末内のデータをいつでも削除できます。",
+    permissions: "ストレージ／ローカル保存",
+  },
+  {
+    id: "awesometap",
+    name: "AwesomeTap",
+    category: "ユーティリティ系（開発中）",
+    body: "加速度・近接センサー、通知リスナー権限（NotificationListenerService）、マイク録音機能等は、端末内でのタップジェスチャー検知およびユーザーが指定したアクションの実行のみに使用します。通知内容や音声データを開発者サーバーへ収集・送信することはありません。",
+    permissions: "センサー、通知アクセス（任意）、マイク（録音アクション設定時）",
+  },
+];
 
 export default function PrivacyPolicyPage() {
   return (
@@ -15,16 +74,30 @@ export default function PrivacyPolicyPage() {
       <Navbar />
 
       <div className="max-w-4xl mx-auto px-6 pt-32 pb-24">
-        <div className="mb-10">
+        <div className="mb-10 flex flex-wrap items-center justify-between gap-4">
           <Link
             href="/"
             className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.25em] text-gold hover:text-gold-light transition-colors"
           >
             ← Back to Home
           </Link>
+          <div className="flex flex-wrap gap-4 text-xs">
+            <Link
+              href="/data-deletion"
+              className="text-foreground/70 hover:text-gold underline decoration-white/20 hover:decoration-gold transition-colors"
+            >
+              データ削除について
+            </Link>
+            <Link
+              href="/support"
+              className="text-foreground/70 hover:text-gold underline decoration-white/20 hover:decoration-gold transition-colors"
+            >
+              サポート・医療免責
+            </Link>
+          </div>
         </div>
 
-        <header className="mb-12 border-b border-white/10 pb-8">
+        <header className="mb-10 border-b border-white/10 pb-8">
           <p className="text-xs uppercase tracking-[0.3em] text-gold mb-3 font-medium">
             Privacy Policy
           </p>
@@ -32,9 +105,30 @@ export default function PrivacyPolicyPage() {
             プライバシーポリシー
           </h1>
           <p className="text-sm text-foreground/60">
-            制定日：2026年12月5日 ／ 事業者：VORTEX FYD
+            制定日：2026年12月5日 ／ 最終更新日：2026年12月28日 ／ 事業者：VORTEX FYD
           </p>
         </header>
+
+        {/* アプリ別アンカー目次 */}
+        <nav
+          aria-label="アプリ別プライバシー詳細"
+          className="mb-10 p-5 rounded-2xl border border-white/10 bg-white/5"
+        >
+          <p className="text-xs uppercase tracking-[0.2em] text-gold font-semibold mb-3">
+            アプリ別プライバシー・権限詳細へ移動
+          </p>
+          <div className="flex flex-wrap gap-2">
+            {APP_DISCLOSURES.map((app) => (
+              <a
+                key={app.id}
+                href={`#${app.id}`}
+                className="px-3 py-1.5 rounded-full text-xs border border-white/15 bg-black/20 text-foreground/80 hover:border-gold/50 hover:text-gold transition-colors"
+              >
+                {app.name}
+              </a>
+            ))}
+          </div>
+        </nav>
 
         <div className="space-y-8 text-sm md:text-base leading-relaxed text-foreground/80">
           <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
@@ -123,7 +217,14 @@ export default function PrivacyPolicyPage() {
                 <span className="text-foreground font-medium">
                   お問い合わせ情報・サーバー側データ等の削除請求：
                 </span>
-                当方が保有するデータの開示、訂正、または削除をご希望の場合は、下記お問い合わせ窓口（
+                当方が保有するデータの開示、訂正、または削除をご希望の場合は、
+                <Link
+                  href="/data-deletion"
+                  className="text-gold underline decoration-gold/40 hover:text-gold-light"
+                >
+                  データ削除のご案内ページ
+                </Link>
+                をご確認のうえ、下記お問い合わせ窓口（
                 <a
                   href="mailto:vortex.fyd14@gmail.com"
                   className="text-gold underline decoration-gold/40 hover:text-gold-light"
@@ -153,9 +254,46 @@ export default function PrivacyPolicyPage() {
             </p>
           </section>
 
+          {/* アプリ別のデータ取り扱い・権限・免責事項 */}
+          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-6">
+            <div>
+              <h2 className="text-lg md:text-xl font-serif font-semibold text-gold mb-2">
+                7. アプリ別のデータ取り扱い・権限・免責事項
+              </h2>
+              <p className="text-sm text-foreground/60">
+                Google Play の各アプリ個別審査・データセーフティ申告・OAuth 審査に参照可能なアプリ別の詳細です。
+              </p>
+            </div>
+
+            <div className="space-y-4">
+              {APP_DISCLOSURES.map((app) => (
+                <article
+                  key={app.id}
+                  id={app.id}
+                  className="scroll-mt-28 p-5 rounded-xl bg-black/25 border border-white/10 space-y-2"
+                >
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <h3 className="text-base md:text-lg font-bold text-foreground">
+                      {app.name}
+                    </h3>
+                    <span className="text-[11px] px-2.5 py-0.5 rounded-full border border-gold/30 bg-gold/5 text-gold">
+                      {app.category}
+                    </span>
+                  </div>
+                  <p className="text-sm text-foreground/75 leading-relaxed">
+                    {app.body}
+                  </p>
+                  <p className="text-xs text-foreground/50">
+                    主な使用権限・連携：{app.permissions}
+                  </p>
+                </article>
+              ))}
+            </div>
+          </section>
+
           <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
-              7. 事業者情報・お問い合わせ窓口
+              8. 事業者情報・お問い合わせ窓口
             </h2>
             <dl className="grid grid-cols-1 md:grid-cols-[160px_1fr] gap-2 md:gap-4 text-foreground/80">
               <dt className="text-foreground/50">事業者名（屋号）</dt>
@@ -195,16 +333,27 @@ export default function PrivacyPolicyPage() {
                 <strong className="text-foreground">Scope:</strong> This Privacy Policy applies to all mobile applications provided by VORTEX FYD (including ObeTrack, TsuShinMemo, FlyerCal, VORTEX_CLIPPER 2, quick_voice_memo, PlateCost, AwesomeTap, ARSS, and other apps published under VORTEX FYD) and https://vortex-fyd.com/.
               </p>
               <p>
-                <strong className="text-foreground">Data Collection &amp; Purpose:</strong>{" "}
-                User-created content (notes, study logs, audio recordings) is primarily stored locally on your device or in your chosen storage to deliver app functionality. When you explicitly trigger AI or external sync features, the relevant input is transmitted to the respective API or integrated service solely to perform the requested action. In FlyerCal, optical character recognition (OCR) runs strictly on-device without transmitting images to developer servers; when you opt in to Google Drive sync, only the limited-access drive.file scope is used to upload flyer photos to your own Google Drive, in compliance with Google API Services User Data Policy (including Limited Use requirements). Crash/diagnostic logs (where applicable) and support inquiry details (email address and message) are used only for app stability and user support.
+                <strong className="text-foreground">Health &amp; Wellness App Disclaimer:</strong>{" "}
+                ObeTrack, TsuShinMemo, and ARSS are self-management, documentation, or experimental wellness utilities only. They are not medical devices and do not provide medical diagnosis, treatment, or clinical advice. Users should consult a qualified healthcare professional for medical decisions.
+              </p>
+              <p>
+                <strong className="text-foreground">Device Permissions &amp; OAuth Integrations:</strong>{" "}
+                User-created content (notes, logs, recordings) is primarily stored locally on your device. Microphone permissions (TsuShinMemo, quick_voice_memo, AwesomeTap), Camera / on-device OCR (FlyerCal), and Sensors / Notification Listener permissions (AwesomeTap) are used solely to deliver the user-triggered features on-device without collecting private content on developer servers. For Notion OAuth (VORTEX_CLIPPER 2), the auth proxy only performs token exchange and does not permanently store clips or credentials. In FlyerCal, OCR runs strictly on-device without transmitting images to developer servers; when you opt in to Google Drive sync, only the limited-access drive.file scope is used to upload flyer photos to your own Google Drive, in compliance with Google API Services User Data Policy (including Limited Use requirements).
               </p>
               <p>
                 <strong className="text-foreground">No Sale of Personal Data:</strong>{" "}
-                VORTEX FYD does not sell personal data to third parties. Data is never shared except as required by law or when necessary to fulfill user-initiated third-party integrations (such as Google Play services, AI APIs, or cloud sync).
+                VORTEX FYD does not sell personal data to third parties. Data is never shared except as required by law or when necessary to fulfill user-initiated third-party integrations.
               </p>
               <p>
-                <strong className="text-foreground">Data Deletion &amp; Contact:</strong>{" "}
-                Local app data can be removed via in-app deletion controls or by uninstalling the app. For deletion requests regarding support correspondence or any server-side data, please contact{" "}
+                <strong className="text-foreground">Data Deletion &amp; Support:</strong>{" "}
+                Local app data can be removed via in-app controls or by uninstalling the app. Full instructions for requesting data deletion are available at{" "}
+                <Link
+                  href="/data-deletion"
+                  className="text-gold underline decoration-gold/40 hover:text-gold-light"
+                >
+                  https://vortex-fyd.com/data-deletion
+                </Link>
+                . For inquiries or deletion requests, please contact{" "}
                 <a
                   href="mailto:vortex.fyd14@gmail.com"
                   className="text-gold underline decoration-gold/40 hover:text-gold-light"
@@ -218,7 +367,7 @@ export default function PrivacyPolicyPage() {
                 We do not knowingly collect personal information from children under 13.
               </p>
               <p className="text-xs text-foreground/50">
-                Effective Date: December 5, 2026
+                Effective Date: December 5, 2026 / Last Updated: December 28, 2026
               </p>
             </div>
           </section>

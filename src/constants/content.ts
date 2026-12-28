@@ -59,6 +59,7 @@ export const SITE_CONTENT = {
         apps: [
           {
             title: "ObeTrack",
+            slug: "obetrack",
             description:
               "体重や生活習慣の推移を無理なく記録・可視化し、継続的な肥満症ケア・健康管理をサポートするトラッキングアプリ。",
             status: "開発中",
@@ -66,6 +67,7 @@ export const SITE_CONTENT = {
           },
           {
             title: "TsuShinMemo（通診メモ）",
+            slug: "tsushinmemo",
             description:
               "診察時の医師の説明を音声認識でわかりやすく整理・記録し、ご本人やご家族との情報共有を支える通院サポートアプリ。",
             status: "開発中",
@@ -73,6 +75,7 @@ export const SITE_CONTENT = {
           },
           {
             title: "ARSS",
+            slug: "arss",
             description:
               "脳機能に対してマルチモーダルな刺激を与え、活性化を目指す実験的ヘルスケアアプリ。",
             status: "開発中",
@@ -87,6 +90,7 @@ export const SITE_CONTENT = {
         apps: [
           {
             title: "FlyerCal",
+            slug: "flyercal",
             description:
               "チラシや案内状を端末内 OCR で読み取り、日時・場所を自動抽出してカレンダーへスムーズに登録できる予定管理アプリ。",
             status: "開発中",
@@ -94,6 +98,7 @@ export const SITE_CONTENT = {
           },
           {
             title: "VORTEX_CLIPPER 2",
+            slug: "vortex-clipper-2",
             description:
               "Web 記事や気になる情報を素早くクリップし、Notion などのナレッジベースへ整理・保存できる情報収集ツール。",
             status: "開発中",
@@ -101,6 +106,7 @@ export const SITE_CONTENT = {
           },
           {
             title: "quick_voice_memo",
+            slug: "quick-voice-memo",
             description:
               "思いついた瞬間を逃さず、素早く録音・記録できる軽量・高速な音声メモアプリ。",
             status: "開発中",
@@ -108,6 +114,7 @@ export const SITE_CONTENT = {
           },
           {
             title: "PlateCost",
+            slug: "platecost",
             description:
               "料理や食事にかかるコストを直感的に記録・試算し、日々の食費管理やメニュー設計を助けるコスト管理アプリ。",
             status: "開発中",
@@ -115,6 +122,7 @@ export const SITE_CONTENT = {
           },
           {
             title: "AwesomeTap",
+            slug: "awesometap",
             description:
               "端末へのタップ操作に録音・ストップウォッチなどのアクションを割り当て、日常操作を効率化するジェスチャーユーティリティ。",
             status: "開発中",
@@ -216,6 +224,8 @@ export const SITE_CONTENT = {
     bottom: {
       copyright: "© 2026 VORTEX FYD. ALL RIGHTS RESERVED.",
       privacy: "Privacy Policy",
+      dataDeletion: "Data Deletion",
+      support: "Support",
       terms: "Terms of Service",
     },
   },

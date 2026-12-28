@@ -138,9 +138,15 @@ export default function Footer() {
         {/* Footer Bottom */}
         <div className="w-full flex flex-col md:flex-row justify-between items-center py-8 border-t border-white/5 text-[10px] text-foreground/40 uppercase tracking-[0.3em] font-medium">
           <p>{SITE_CONTENT.footer.bottom.copyright}</p>
-          <div className="flex gap-8 mt-6 md:mt-0">
+          <div className="flex flex-wrap justify-center gap-6 mt-6 md:mt-0">
             <Link href="/privacy" className="hover:text-gold transition-colors">
               {SITE_CONTENT.footer.bottom.privacy}
+            </Link>
+            <Link href="/data-deletion" className="hover:text-gold transition-colors">
+              {SITE_CONTENT.footer.bottom.dataDeletion}
+            </Link>
+            <Link href="/support" className="hover:text-gold transition-colors">
+              {SITE_CONTENT.footer.bottom.support}
             </Link>
             <Link href="/terms" className="hover:text-gold transition-colors">
               {SITE_CONTENT.footer.bottom.terms}

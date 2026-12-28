@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { SITE_CONTENT } from "@/constants/content";
 import { motion } from "framer-motion";
 import {
@@ -87,9 +88,15 @@ export default function AppSection() {
                       <h5 className="text-xl font-bold mb-3 tracking-tight pr-14">
                         {app.title}
                       </h5>
-                      <p className="text-foreground/60 text-sm leading-relaxed font-light">
+                      <p className="text-foreground/60 text-sm leading-relaxed font-light mb-5">
                         {app.description}
                       </p>
+                      <Link
+                        href={`/privacy#${app.slug}`}
+                        className="mt-auto text-xs text-gold/80 hover:text-gold underline decoration-gold/30 hover:decoration-gold transition-colors"
+                      >
+                        プライバシーポリシー
+                      </Link>
                     </motion.div>
                   );
                 })}
