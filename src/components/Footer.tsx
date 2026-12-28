@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { SITE_CONTENT } from "@/constants/content";
 import { motion, AnimatePresence } from "framer-motion";
-import { Mail, User, ChevronDown, Video } from "lucide-react";
+import { Mail, User, ChevronDown, Video, BookOpen } from "lucide-react";
 import { useState } from "react";
 
 export default function Footer() {
@@ -101,18 +101,30 @@ export default function Footer() {
                       {SITE_CONTENT.footer.contact.description}
                     </p>
                     <div className="space-y-4">
-                      <div className="flex items-center gap-4 text-foreground/80 hover:text-gold transition-colors cursor-pointer group">
+                      <a
+                        href={`mailto:${SITE_CONTENT.footer.contact.email}`}
+                        className="flex items-center gap-4 text-foreground/80 hover:text-gold transition-colors cursor-pointer group"
+                      >
                         <Mail className="w-4 h-4" />
                         <span className="font-medium group-hover:underline decoration-gold/30">{SITE_CONTENT.footer.contact.email}</span>
-                      </div>
+                      </a>
                       <a 
-                        href={SITE_CONTENT.mediaSection.youtubeUrl}
+                        href={SITE_CONTENT.footer.contact.youtubeUrl}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex items-center gap-4 text-foreground/80 hover:text-red-500 transition-colors cursor-pointer group"
                       >
                         <Video className="w-4 h-4" />
-                        <span className="font-medium group-hover:underline decoration-red-500/30">{SITE_CONTENT.mediaSection.youtubeButton}</span>
+                        <span className="font-medium group-hover:underline decoration-red-500/30">{SITE_CONTENT.footer.contact.youtubeButton}</span>
+                      </a>
+                      <a 
+                        href={SITE_CONTENT.footer.contact.noteUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center gap-4 text-foreground/80 hover:text-gold transition-colors cursor-pointer group"
+                      >
+                        <BookOpen className="w-4 h-4" />
+                        <span className="font-medium group-hover:underline decoration-gold/30">{SITE_CONTENT.footer.contact.noteButton}</span>
                       </a>
                     </div>
                   </div>

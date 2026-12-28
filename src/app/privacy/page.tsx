@@ -42,7 +42,7 @@ export default function PrivacyPolicyPage() {
               1. 適用範囲
             </h2>
             <p>
-              本プライバシーポリシー（以下「本ポリシー」）は、VORTEX FYD（代表：田中 嗣朗、以下「当方」）が提供するすべてのモバイルアプリケーション（FlyerCal、StockEcho、VortexNote、NForgEt、ARSS その他 VORTEX FYD が提供するすべてのアプリを含みます。以下「本アプリ」）および Web サイト（
+              本プライバシーポリシー（以下「本ポリシー」）は、VORTEX FYD（代表：田中 嗣朗、以下「当方」）が提供するすべてのモバイルアプリケーション（ObeTrack、TsuShinMemo、FlyerCal、VORTEX_CLIPPER 2、quick_voice_memo、PlateCost、AwesomeTap、ARSS その他 VORTEX FYD が提供するすべてのアプリを含みます。以下「本アプリ」）および Web サイト（
               <a
                 href="https://vortex-fyd.com/"
                 className="text-gold underline decoration-gold/40 hover:text-gold-light"
@@ -192,7 +192,7 @@ export default function PrivacyPolicyPage() {
                 VORTEX FYD (Representative: Tsuguro Tanaka), 2F-C Shibuya Dogenzaka Tokyu Building, 1-10-8 Dogenzaka, Shibuya-ku, Tokyo 150-0043, Japan.
               </p>
               <p>
-                <strong className="text-foreground">Scope:</strong> This Privacy Policy applies to all mobile applications provided by VORTEX FYD (including FlyerCal, StockEcho, VortexNote, NForgEt, ARSS, and other apps published under VORTEX FYD) and https://vortex-fyd.com/.
+                <strong className="text-foreground">Scope:</strong> This Privacy Policy applies to all mobile applications provided by VORTEX FYD (including ObeTrack, TsuShinMemo, FlyerCal, VORTEX_CLIPPER 2, quick_voice_memo, PlateCost, AwesomeTap, ARSS, and other apps published under VORTEX FYD) and https://vortex-fyd.com/.
               </p>
               <p>
                 <strong className="text-foreground">Data Collection &amp; Purpose:</strong>{" "}

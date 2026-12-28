@@ -42,7 +42,7 @@ export default function TermsOfServicePage() {
               1. 適用
             </h2>
             <p>
-              本利用規約（以下「本規約」）は、VORTEX FYD（代表：田中 嗣朗、以下「当方」）が提供するすべてのモバイルアプリケーション（StockEcho、VortexNote、NForgEt、ARSS その他 VORTEX FYD が提供するすべてのアプリを含みます。以下「本サービス」）および Web サイト（
+              本利用規約（以下「本規約」）は、VORTEX FYD（代表：田中 嗣朗、以下「当方」）が提供するすべてのモバイルアプリケーション（ObeTrack、TsuShinMemo、FlyerCal、VORTEX_CLIPPER 2、quick_voice_memo、PlateCost、AwesomeTap、ARSS その他 VORTEX FYD が提供するすべてのアプリを含みます。以下「本サービス」）および Web サイト（
               <a
                 href="https://vortex-fyd.com/"
                 className="text-gold underline decoration-gold/40 hover:text-gold-light"

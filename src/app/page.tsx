@@ -2,6 +2,7 @@ import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import AppSection from "@/components/AppSection";
 import MediaSection from "@/components/MediaSection";
+import VisionSection from "@/components/VisionSection";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -11,6 +12,7 @@ export default function Home() {
       <Hero />
       <AppSection />
       <MediaSection />
+      <VisionSection />
       <Footer />
     </main>
   );
