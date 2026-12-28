@@ -57,7 +57,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.7, duration: 0.8 }}
-          className="max-w-xl mx-auto text-base md:text-lg text-foreground/60 font-light leading-relaxed mb-10 whitespace-pre-line"
+          className="max-w-xl mx-auto text-base md:text-lg text-slate-300 font-light leading-relaxed mb-10 whitespace-pre-line"
         >
           {SITE_CONTENT.hero.subtext}
         </motion.p>
@@ -71,7 +71,7 @@ export default function Hero() {
           <a href="#apps" className="px-8 py-3 bg-gold text-background font-bold rounded-full hover:bg-gold-light transition-all duration-300 shadow-lg shadow-gold/20">
             {SITE_CONTENT.hero.buttons.primary}
           </a>
-          <a href="#company" className="px-8 py-3 glass rounded-full border border-white/10 hover:bg-white/5 transition-colors duration-300">
+          <a href="#company" className="px-8 py-3 glass rounded-full border border-slate-400/45 bg-[#111b2e]/80 hover:bg-[#18253d] hover:border-gold/60 transition-colors duration-300">
             {SITE_CONTENT.hero.buttons.secondary}
           </a>
         </motion.div>

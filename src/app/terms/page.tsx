@@ -37,7 +37,7 @@ export default function TermsOfServicePage() {
         </header>
 
         <div className="space-y-8 text-sm md:text-base leading-relaxed text-foreground/80">
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               1. 適用
             </h2>
@@ -53,7 +53,7 @@ export default function TermsOfServicePage() {
             </p>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               2. 禁止事項
             </h2>
@@ -66,7 +66,7 @@ export default function TermsOfServicePage() {
             </ul>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               3. 知的財産権
             </h2>
@@ -75,7 +75,7 @@ export default function TermsOfServicePage() {
             </p>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               4. 免責事項（AI 出力およびアプリ利用）
             </h2>
@@ -92,7 +92,7 @@ export default function TermsOfServicePage() {
             </ul>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               5. サービスの変更・終了および規約の変更
             </h2>
@@ -101,7 +101,7 @@ export default function TermsOfServicePage() {
             </p>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               6. 準拠法および管轄
             </h2>
@@ -110,7 +110,7 @@ export default function TermsOfServicePage() {
             </p>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               7. 事業者情報・お問い合わせ
             </h2>

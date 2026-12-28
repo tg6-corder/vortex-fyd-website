@@ -32,7 +32,7 @@ export default function MediaSection() {
           <h3 className="text-3xl md:text-5xl font-serif font-bold tracking-tight mb-6 whitespace-pre-line leading-tight">
             {title}
           </h3>
-          <p className="text-base md:text-lg text-foreground/60 font-light leading-relaxed mb-10">
+          <p className="text-base md:text-lg text-slate-300 font-light leading-relaxed mb-10">
             {description}
           </p>
 
@@ -67,7 +67,7 @@ export default function MediaSection() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ delay: 0 }}
             viewport={{ once: true }}
-            className="p-8 rounded-2xl bg-white/5 border border-white/10 hover:border-gold/30 transition-all duration-300 flex flex-col justify-between"
+            className="p-8 rounded-2xl bg-[#111b2e]/95 border border-slate-400/35 shadow-[0_10px_30px_rgba(0,0,0,0.48)] ring-1 ring-inset ring-white/10 hover:border-gold/65 transition-all duration-300 flex flex-col justify-between"
           >
             <div>
               <div className="flex items-center gap-3 mb-5">
@@ -81,7 +81,7 @@ export default function MediaSection() {
               <h4 className="text-xl font-serif font-bold mb-3">
                 {note.title}
               </h4>
-              <p className="text-sm text-foreground/60 font-light leading-relaxed mb-8">
+              <p className="text-sm text-slate-300 font-light leading-relaxed mb-8">
                 {note.description}
               </p>
             </div>
@@ -103,7 +103,7 @@ export default function MediaSection() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
             viewport={{ once: true }}
-            className="p-8 rounded-2xl bg-white/5 border border-white/10 hover:border-gold/30 transition-all duration-300 flex flex-col"
+            className="p-8 rounded-2xl bg-[#111b2e]/95 border border-slate-400/35 shadow-[0_10px_30px_rgba(0,0,0,0.48)] ring-1 ring-inset ring-white/10 hover:border-gold/65 transition-all duration-300 flex flex-col"
           >
             <div className="flex items-center gap-3 mb-5">
               <div className="w-10 h-10 rounded-xl bg-red-500/10 flex items-center justify-center">
@@ -123,7 +123,7 @@ export default function MediaSection() {
                     href={pl.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group flex items-center justify-between gap-3 px-4 py-3 rounded-xl bg-white/5 border border-white/10 hover:border-red-400/50 hover:bg-white/[0.08] text-sm text-foreground/85 hover:text-foreground transition-all duration-200"
+                    className="group flex items-center justify-between gap-3 px-4 py-3 rounded-xl bg-[#18253d]/85 border border-slate-400/35 hover:border-red-400/70 hover:bg-[#1f2f4d] text-sm text-slate-100 hover:text-white transition-all duration-200"
                   >
                     <span className="flex items-center gap-2.5">
                       <ListVideo className="w-4 h-4 text-red-400 shrink-0" />
@@ -142,7 +142,7 @@ export default function MediaSection() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
             viewport={{ once: true }}
-            className="p-8 rounded-2xl bg-white/5 border border-white/10 hover:border-gold/30 transition-all duration-300 flex flex-col"
+            className="p-8 rounded-2xl bg-[#111b2e]/95 border border-slate-400/35 shadow-[0_10px_30px_rgba(0,0,0,0.48)] ring-1 ring-inset ring-white/10 hover:border-gold/65 transition-all duration-300 flex flex-col"
           >
             <div className="flex items-center gap-3 mb-5">
               <div className="w-10 h-10 rounded-xl bg-gold/10 flex items-center justify-center">
@@ -162,7 +162,7 @@ export default function MediaSection() {
                     href={pl.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group flex items-center justify-between gap-3 px-4 py-3 rounded-xl bg-white/5 border border-white/10 hover:border-gold/40 hover:bg-white/[0.08] text-sm text-foreground/85 hover:text-foreground transition-all duration-200"
+                    className="group flex items-center justify-between gap-3 px-4 py-3 rounded-xl bg-[#18253d]/85 border border-slate-400/35 hover:border-gold/65 hover:bg-[#1f2f4d] text-sm text-slate-100 hover:text-white transition-all duration-200"
                   >
                     <span className="flex items-center gap-2.5">
                       <ListVideo className="w-4 h-4 text-gold shrink-0" />

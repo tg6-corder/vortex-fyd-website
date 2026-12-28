@@ -14,14 +14,14 @@ export default function Footer() {
   };
 
   return (
-    <footer id="company" className="py-24 px-6 border-t border-white/5 bg-black/20">
+    <footer id="company" className="py-24 px-6 border-t border-slate-500/30 bg-[#050914]">
       <div className="max-w-4xl mx-auto flex flex-col items-center">
         
         {/* Interactive Sections Container */}
         <div className="w-full space-y-4 mb-20">
           
           {/* Company Information Accordion */}
-          <div className="border border-white/10 rounded-2xl overflow-hidden bg-white/5 backdrop-blur-sm">
+          <div className="border border-slate-400/35 rounded-2xl overflow-hidden bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 backdrop-blur-sm">
             <button 
               onClick={() => toggleSection('company')}
               className="w-full px-8 py-6 flex items-center justify-between group hover:bg-white/5 transition-colors"
@@ -46,21 +46,21 @@ export default function Footer() {
                   exit={{ height: 0, opacity: 0 }}
                   transition={{ duration: 0.3, ease: "easeInOut" }}
                 >
-                  <div className="px-8 pb-8 space-y-4 border-t border-white/5 pt-6">
+                  <div className="px-8 pb-8 space-y-4 border-t border-slate-500/30 pt-6">
                     <div className="flex justify-between items-center py-2">
-                      <span className="text-foreground/40 text-sm">屋号 / Trademark</span>
-                      <span className="text-foreground/80 font-serif">{SITE_CONTENT.footer.company.trademark}</span>
+                      <span className="text-slate-400 text-sm">屋号 / Trademark</span>
+                      <span className="text-slate-100 font-serif">{SITE_CONTENT.footer.company.trademark}</span>
                     </div>
                     <div className="flex justify-between items-center py-2">
-                      <span className="text-foreground/40 text-sm">代表者 / Representative</span>
-                      <span className="text-foreground/80">{SITE_CONTENT.footer.company.representative}</span>
+                      <span className="text-slate-400 text-sm">代表者 / Representative</span>
+                      <span className="text-slate-100">{SITE_CONTENT.footer.company.representative}</span>
                     </div>
                     <div className="flex justify-between items-center py-2">
-                      <span className="text-foreground/40 text-sm">所在地 / Address</span>
-                      <span className="text-foreground/80 text-right">{SITE_CONTENT.footer.company.address}</span>
+                      <span className="text-slate-400 text-sm">所在地 / Address</span>
+                      <span className="text-slate-100 text-right">{SITE_CONTENT.footer.company.address}</span>
                     </div>
-                    <div className="pt-4 border-t border-white/5">
-                      <p className="text-[10px] text-foreground/30 leading-relaxed uppercase tracking-[0.2em]">
+                    <div className="pt-4 border-t border-slate-500/30">
+                      <p className="text-[11px] text-slate-300/80 leading-relaxed uppercase tracking-[0.15em]">
                         {SITE_CONTENT.footer.company.business}
                       </p>
                     </div>
@@ -71,7 +71,7 @@ export default function Footer() {
           </div>
 
           {/* Contact Information Accordion */}
-          <div className="border border-white/10 rounded-2xl overflow-hidden bg-white/5 backdrop-blur-sm">
+          <div className="border border-slate-400/35 rounded-2xl overflow-hidden bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 backdrop-blur-sm">
             <button 
               onClick={() => toggleSection('contact')}
               className="w-full px-8 py-6 flex items-center justify-between group hover:bg-white/5 transition-colors"
@@ -96,8 +96,8 @@ export default function Footer() {
                   exit={{ height: 0, opacity: 0 }}
                   transition={{ duration: 0.3, ease: "easeInOut" }}
                 >
-                  <div className="px-8 pb-8 border-t border-white/5 pt-6">
-                    <p className="text-foreground/50 font-light mb-6 text-sm">
+                  <div className="px-8 pb-8 border-t border-slate-500/30 pt-6">
+                    <p className="text-slate-300 font-light mb-6 text-sm">
                       {SITE_CONTENT.footer.contact.description}
                     </p>
                     <div className="space-y-4">
@@ -136,7 +136,7 @@ export default function Footer() {
         </div>
 
         {/* Footer Bottom */}
-        <div className="w-full flex flex-col md:flex-row justify-between items-center py-8 border-t border-white/5 text-[10px] text-foreground/40 uppercase tracking-[0.3em] font-medium">
+        <div className="w-full flex flex-col md:flex-row justify-between items-center py-8 border-t border-slate-500/30 text-[10px] text-slate-400 uppercase tracking-[0.3em] font-medium">
           <p>{SITE_CONTENT.footer.bottom.copyright}</p>
           <div className="flex flex-wrap justify-center gap-6 mt-6 md:mt-0">
             <Link href="/privacy" className="hover:text-gold transition-colors">

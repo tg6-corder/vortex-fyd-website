@@ -37,14 +37,14 @@ export default function SupportPage() {
         </header>
 
         <div className="space-y-8 text-sm md:text-base leading-relaxed text-foreground/80">
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-4">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-4">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               1. お問い合わせ窓口
             </h2>
             <p>
               アプリの使い方、ご要望、不具合報告、その他ご相談は以下のメールアドレスまでお送りください。
             </p>
-            <div className="p-5 rounded-xl bg-black/25 border border-white/10 space-y-2 text-sm">
+            <div className="p-5 rounded-xl bg-[#18253d]/85 border border-slate-400/35 space-y-2 text-sm">
               <p>
                 <span className="text-foreground/50">メールアドレス：</span>
                 <a
@@ -63,7 +63,7 @@ export default function SupportPage() {
             </div>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               2. 不具合報告時にお知らせいただきたい情報
             </h2>
@@ -75,7 +75,7 @@ export default function SupportPage() {
             </ul>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-gold/35 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-gold/55 bg-[#131f35]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               3. 医療・ヘルスケア系アプリに関する重要な免責事項
             </h2>
@@ -89,26 +89,26 @@ export default function SupportPage() {
             </ul>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               4. 関連ポリシー・ご案内
             </h2>
             <div className="flex flex-wrap gap-4 pt-1 text-sm">
               <Link
                 href="/privacy"
-                className="px-4 py-2 rounded-xl border border-white/15 bg-black/20 hover:border-gold/50 hover:text-gold transition-colors"
+                className="px-4 py-2 rounded-xl border border-slate-400/35 bg-[#18253d]/85 hover:border-gold/65 hover:text-gold transition-colors"
               >
                 プライバシーポリシー
               </Link>
               <Link
                 href="/data-deletion"
-                className="px-4 py-2 rounded-xl border border-white/15 bg-black/20 hover:border-gold/50 hover:text-gold transition-colors"
+                className="px-4 py-2 rounded-xl border border-slate-400/35 bg-[#18253d]/85 hover:border-gold/65 hover:text-gold transition-colors"
               >
                 データ削除のご案内
               </Link>
               <Link
                 href="/terms"
-                className="px-4 py-2 rounded-xl border border-white/15 bg-black/20 hover:border-gold/50 hover:text-gold transition-colors"
+                className="px-4 py-2 rounded-xl border border-slate-400/35 bg-[#18253d]/85 hover:border-gold/65 hover:text-gold transition-colors"
               >
                 利用規約
               </Link>

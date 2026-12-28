@@ -112,7 +112,7 @@ export default function PrivacyPolicyPage() {
         {/* アプリ別アンカー目次 */}
         <nav
           aria-label="アプリ別プライバシー詳細"
-          className="mb-10 p-5 rounded-2xl border border-white/10 bg-white/5"
+          className="mb-10 p-5 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10"
         >
           <p className="text-xs uppercase tracking-[0.2em] text-gold font-semibold mb-3">
             アプリ別プライバシー・権限詳細へ移動
@@ -122,7 +122,7 @@ export default function PrivacyPolicyPage() {
               <a
                 key={app.id}
                 href={`#${app.id}`}
-                className="px-3 py-1.5 rounded-full text-xs border border-white/15 bg-black/20 text-foreground/80 hover:border-gold/50 hover:text-gold transition-colors"
+                className="px-3 py-1.5 rounded-full text-xs border border-slate-400/35 bg-[#18253d]/85 text-slate-100 hover:border-gold/50 hover:text-gold transition-colors"
               >
                 {app.name}
               </a>
@@ -131,7 +131,7 @@ export default function PrivacyPolicyPage() {
         </nav>
 
         <div className="space-y-8 text-sm md:text-base leading-relaxed text-foreground/80">
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               1. 適用範囲
             </h2>
@@ -147,7 +147,7 @@ export default function PrivacyPolicyPage() {
             </p>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-4">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-4">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               2. 取得する情報と利用目的
             </h2>
@@ -188,7 +188,7 @@ export default function PrivacyPolicyPage() {
             </ul>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               3. 第三者提供および外部サービス
             </h2>
@@ -204,7 +204,7 @@ export default function PrivacyPolicyPage() {
             </ul>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               4. データの管理および削除方法
             </h2>
@@ -236,7 +236,7 @@ export default function PrivacyPolicyPage() {
             </ul>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               5. 子どものプライバシー
             </h2>
@@ -245,7 +245,7 @@ export default function PrivacyPolicyPage() {
             </p>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               6. 安全管理措置および本ポリシーの改定
             </h2>
@@ -255,7 +255,7 @@ export default function PrivacyPolicyPage() {
           </section>
 
           {/* アプリ別のデータ取り扱い・権限・免責事項 */}
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-6">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-6">
             <div>
               <h2 className="text-lg md:text-xl font-serif font-semibold text-gold mb-2">
                 7. アプリ別のデータ取り扱い・権限・免責事項
@@ -270,7 +270,7 @@ export default function PrivacyPolicyPage() {
                 <article
                   key={app.id}
                   id={app.id}
-                  className="scroll-mt-28 p-5 rounded-xl bg-black/25 border border-white/10 space-y-2"
+                  className="scroll-mt-28 p-5 rounded-xl bg-[#18253d]/85 border border-slate-400/35 space-y-2"
                 >
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <h3 className="text-base md:text-lg font-bold text-foreground">
@@ -291,7 +291,7 @@ export default function PrivacyPolicyPage() {
             </div>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               8. 事業者情報・お問い合わせ窓口
             </h2>
@@ -320,7 +320,7 @@ export default function PrivacyPolicyPage() {
             </dl>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-gold/30 bg-white/5 space-y-4">
+          <section className="p-6 md:p-8 rounded-2xl border border-gold/55 bg-[#131f35]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] space-y-4">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               English Summary (For Google Play &amp; Global Users)
             </h2>

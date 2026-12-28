@@ -37,7 +37,7 @@ export default function DataDeletionPage() {
         </header>
 
         <div className="space-y-8 text-sm md:text-base leading-relaxed text-foreground/80">
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               1. 端末内に保存されたデータの削除方法
             </h2>
@@ -51,7 +51,7 @@ export default function DataDeletionPage() {
             </ul>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               2. 外部サービス連携（OAuth）の解除方法
             </h2>
@@ -71,14 +71,14 @@ export default function DataDeletionPage() {
             </ul>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-4">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-4">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               3. 開発者へのデータ削除リクエスト方法
             </h2>
             <p>
               お問い合わせメール履歴や、万が一サーバー側に一時保持されたデータがある場合の削除をご希望の方は、下記窓口宛にメールでご連絡ください。
             </p>
-            <div className="p-5 rounded-xl bg-black/25 border border-white/10 space-y-2 text-sm">
+            <div className="p-5 rounded-xl bg-[#18253d]/85 border border-slate-400/35 space-y-2 text-sm">
               <p>
                 <span className="text-foreground/50">送信先：</span>
                 <a
@@ -101,7 +101,7 @@ export default function DataDeletionPage() {
             </p>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-white/10 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-slate-400/35 bg-[#111b2e]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] ring-1 ring-inset ring-white/10 space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               4. 削除対象と保持期間について
             </h2>
@@ -117,7 +117,7 @@ export default function DataDeletionPage() {
             </ul>
           </section>
 
-          <section className="p-6 md:p-8 rounded-2xl border border-gold/30 bg-white/5 space-y-3">
+          <section className="p-6 md:p-8 rounded-2xl border border-gold/55 bg-[#131f35]/95 shadow-[0_8px_24px_rgba(0,0,0,0.45)] space-y-3">
             <h2 className="text-lg md:text-xl font-serif font-semibold text-gold">
               English Summary (Google Play Data Deletion Policy)
             </h2>
