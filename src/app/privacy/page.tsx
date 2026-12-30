@@ -49,22 +49,22 @@ const APP_DISCLOSURES = [
     id: "quick-voice-memo",
     name: "quick_voice_memo",
     category: "ユーティリティ系（開発中）",
-    body: "マイク権限はユーザー操作による録音および音声メモの保存のみに利用します。録音データは原則端末内に保存され、ユーザーが明示的に外部連携・共有を実行しない限り開発者サーバーや第三者へ送信することはありません。",
-    permissions: "マイク",
+    body: "マイク権限はユーザー操作による録音および音声メモ作成のみに利用します。録音音声・メモデータは端末内に保存され、開発者サーバーへ収集・保存することはありません。音声の文字起こしは端末の OS 標準音声認識サービスを利用するため、端末設定により音声認識サービスの提供元（Google 等）へ音声が送信される場合があります。任意の Notion 連携（OAuth）を利用する際は、アクセストークン交換のために開発者管理のステートレスな中継プロキシを一時通過しますが、認証情報やメモ内容を永続保存・ログ記録することはありません。",
+    permissions: "マイク、フォアグラウンドサービス（microphone）、通知、インターネット通信（音声認識・任意 Notion 連携・課金確認）",
   },
   {
     id: "platecost",
     name: "PlateCost",
     category: "ユーティリティ系（開発中）",
-    body: "食材・料理のコスト計算およびメモ記録は端末内に保存されます。アプリ内の削除操作またはアプリのアンインストールにより、端末内のデータをいつでも削除できます。",
-    permissions: "ストレージ／ローカル保存",
+    body: "食材・料理のコスト計算およびメモ記録はすべて端末内のみに保存され、開発者サーバーへ送信・収集することはありません（アプリ独自のインターネット通信権限も使用しません）。アプリ内の削除操作またはアプリのアンインストールにより、端末内のデータをいつでも削除できます。",
+    permissions: "なし（アプリ内購入時の Google Play Billing のみ）",
   },
   {
     id: "awesometap",
     name: "AwesomeTap",
     category: "ユーティリティ系（開発中）",
-    body: "加速度・近接センサー、通知リスナー権限（NotificationListenerService）、マイク録音機能等は、端末内でのタップジェスチャー検知およびユーザーが指定したアクションの実行のみに使用します。通知内容や音声データを開発者サーバーへ収集・送信することはありません。",
-    permissions: "センサー、通知アクセス（任意）、マイク（録音アクション設定時）",
+    body: "加速度・近接・照度センサーおよびフォアグラウンドサービス維持用の通知機能は、端末内でのタップジェスチャー検知およびユーザーが指定した操作（音楽・音量調整、時刻読み上げ、ストップウォッチ、クイックタイマー等）の実行のみに使用します。センサー情報や操作履歴を開発者サーバーへ収集・送信することはありません。",
+    permissions: "フォアグラウンドサービス（specialUse）、通知表示（任意）、Google Play 課金確認",
   },
 ];
 
@@ -105,7 +105,7 @@ export default function PrivacyPolicyPage() {
             プライバシーポリシー
           </h1>
           <p className="text-sm text-foreground/60">
-            制定日：2026年12月5日 ／ 最終更新日：2026年12月28日 ／ 事業者：VORTEX FYD
+            制定日：2026年12月5日 ／ 最終更新日：2026年12月30日 ／ 事業者：VORTEX FYD
           </p>
         </header>
 
@@ -338,7 +338,7 @@ export default function PrivacyPolicyPage() {
               </p>
               <p>
                 <strong className="text-foreground">Device Permissions &amp; OAuth Integrations:</strong>{" "}
-                User-created content (notes, logs, recordings) is primarily stored locally on your device. Microphone permissions (TsuShinMemo, quick_voice_memo, AwesomeTap), Camera / on-device OCR (FlyerCal), and Sensors / Notification Listener permissions (AwesomeTap) are used solely to deliver the user-triggered features on-device without collecting private content on developer servers. For Notion OAuth (VORTEX_CLIPPER 2), the auth proxy only performs token exchange and does not permanently store clips or credentials. In FlyerCal, OCR runs strictly on-device without transmitting images to developer servers; when you opt in to Google Drive sync, only the limited-access drive.file scope is used to upload flyer photos to your own Google Drive, in compliance with Google API Services User Data Policy (including Limited Use requirements).
+                User-created content (notes, logs, recordings) is primarily stored locally on your device. Microphone permissions (TsuShinMemo, quick_voice_memo), Camera / on-device OCR (FlyerCal), and Sensors / Foreground Service notification (AwesomeTap) are used solely to deliver the user-triggered features on-device without collecting private content on developer servers. Speech-to-text in quick_voice_memo relies on the Android OS default speech recognition service (which may process audio via the device&apos;s speech recognition provider depending on device settings). For optional Notion OAuth (VORTEX_CLIPPER 2, quick_voice_memo), the stateless auth proxy only performs token exchange and does not permanently store or log clips or credentials. In FlyerCal, OCR runs strictly on-device without transmitting images to developer servers; when you opt in to Google Drive sync, only the limited-access drive.file scope is used to upload flyer photos to your own Google Drive, in compliance with Google API Services User Data Policy (including Limited Use requirements).
               </p>
               <p>
                 <strong className="text-foreground">No Sale of Personal Data:</strong>{" "}
@@ -367,7 +367,7 @@ export default function PrivacyPolicyPage() {
                 We do not knowingly collect personal information from children under 13.
               </p>
               <p className="text-xs text-foreground/50">
-                Effective Date: December 5, 2026 / Last Updated: December 28, 2026
+                Effective Date: December 5, 2026 / Last Updated: December 30, 2026
               </p>
             </div>
           </section>

@@ -124,7 +124,7 @@ export const SITE_CONTENT = {
             title: "AwesomeTap",
             slug: "awesometap",
             description:
-              "端末へのタップ操作に録音・ストップウォッチなどのアクションを割り当て、日常操作を効率化するジェスチャーユーティリティ。",
+              "端末へのタップ操作に音楽・音量調整、時刻読み上げ、ストップウォッチ、クイックタイマーなどのアクションを割り当て、日常操作を効率化するジェスチャーユーティリティ。",
             status: "開発中",
             icon: "smartphone",
           },
